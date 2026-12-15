@@ -107,8 +107,11 @@ Create an admin account with `python manage.py createsuperuser`, then visit `htt
 
 Do not commit `.env` files, secret keys, database credentials, or local database files.
 
-## Live link
-Add the deployed frontend URL here after deployment.
 
-## Screenshots
-Add screenshots of the dashboard, patient form, filters, and responsive mobile layout before submission.
+## Live Application
+
+Frontend: https://your-frontend-url.vercel.app
+
+Backend API: https://your-backend-url.onrender.com/api/patients/
+
+
