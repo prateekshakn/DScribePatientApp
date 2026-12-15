@@ -1,0 +1,42 @@
+# __pycache__/
+# *.py[cod]
+# db.sqlite3
+# .env
+# staticfiles/
+# .venv/
+
+
+
+# # Python
+# venv/
+# .venv/
+# __pycache__/
+# *.pyc
+
+# # Django
+# db.sqlite3
+# .env
+
+# # React
+# node_modules/
+# dist/
+
+# # Environment
+# .env.local
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Django
+db.sqlite3
+.env
+
+# React
+node_modules/
+dist/
+
+# Secrets
+.env.local
