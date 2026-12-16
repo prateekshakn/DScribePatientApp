@@ -110,8 +110,8 @@ Do not commit `.env` files, secret keys, database credentials, or local database
 
 ## Live Application
 
-Frontend: https://your-frontend-url.vercel.app
+Frontend: https://d-scribe-patient-app-virid.vercel.app/
 
-Backend API: https://your-backend-url.onrender.com/api/patients/
+Backend API: https://dscribe-patient-backend-new.onrender.com/api/patients/
 
 
